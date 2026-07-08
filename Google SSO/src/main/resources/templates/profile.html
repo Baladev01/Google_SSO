@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+</head>
+<body>
+
+<h2>Login Successful</h2>
+
+<p><b>Name :</b> <span th:text="${name}"></span></p>
+
+<p><b>Email :</b> <span th:text="${email}"></span></p>
+
+<form action="/logout" method="post">
+    <button type="submit">Logout</button>
+</form>
+
+</body>
+</html>
